@@ -71,10 +71,10 @@ WORDS = [
 ]
 
 def play(text, lang):
-    q = urllib.parse.quote(text)
-    url = f"https://translate.google.com/translate_tts?ie=UTF-8&q={q}&tl={lang}&client=tw-ob"
-    st.audio(url, format="audio/mp3")
-
+    tts = gTTS(text, lang=lang)
+    buf = io.BytesIO()
+        tts.write_to_fp(buf)
+    st.audio(buf, format="audio/mp3")
 tab1, tab2, tab3 = st.tabs(["📚 كلمات","🎮 لعبة","🤖 اسأل AI"])
 
 with tab1:
