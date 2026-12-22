@@ -97,14 +97,14 @@ with tab1:
         if st.button("🔊 اسمع بالفرنسية"):
             play(w[2], "fr")
     if st.button("كلمة جديدة ➡️"):
-        st.session_state.word = random.choice(WORDS)
+        st.session_state.word = random.choice(words)
         st.rerun()
-    st.write(f"عندنا دابا {len(WORDS)} كلمة ! 🎉")
+    st.write(f"عندنا دابا {len(words)} كلمة ! 🎉")
 
 with tab2:
     st.header("شنو هي هاد الكلمة؟")
     if "quiz" not in st.session_state:
-        st.session_state.quiz = random.choice(WORDS)
+        st.session_state.quiz = random.choice(words)
     q = st.session_state.quiz
     st.subheader(q[0])
     st.write("اسمع و جاوب 🔊")
@@ -119,7 +119,7 @@ with tab2:
             else:
                 st.error(f"لا، الصحيح هو : {q[1]}")
     if st.button("سؤال جديد 🔄"):
-        st.session_state.quiz = random.choice(WORDS)
+        st.session_state.quiz = random.choice(words)
         st.rerun()
 
 with tab3:
