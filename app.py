@@ -1,6 +1,7 @@
 import streamlit as st
 import random
-import urllib.parse
+from gtts import gTTS
+import io
 
 st.set_page_config(page_title="LingoKids AI", page_icon="🌈")
 st.title("🌈 LingoKids AI")
@@ -138,5 +139,8 @@ months = ["January","February","March","April","May","June","July","August","Sep
 months_ar = ["يناير","فبراير","مارس","أبريل","ماي","يونيو","يوليوز","غشت","شتنبر","أكتوبر","نونبر","دجنبر"]
 choice = st.selectbox("اختاري الشهر", months)
 i = months.index(choice)
-st.success(f"{choice} - {months_ar[i]}")
-st.audio(f"https://translate.google.com/translate_tts?ie=UTF-8&q={choice}&tl=en&client=tw-ob")
+st.write(f"**{choice}** : {months_ar[i]}")
+tts = gTTS(choice, lang='en')
+buf = io.BytesIO()
+tts.write_to_fp(buf)
+st.audio(buf, format='audio/mp3')
