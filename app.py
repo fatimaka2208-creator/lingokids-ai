@@ -73,7 +73,7 @@ WORDS = [
 def play(text, lang):
     tts = gTTS(text, lang=lang)
     buf = io.BytesIO()
-        tts.write_to_fp(buf)
+    tts.write_to_fp(buf)
     st.audio(buf, format="audio/mp3")
 tab1, tab2, tab3 = st.tabs(["📚 كلمات","🎮 لعبة","🤖 اسأل AI"])
 
