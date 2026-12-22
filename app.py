@@ -97,7 +97,7 @@ with tab1:
         if st.button("🔊 اسمع بالفرنسية"):
             play(w[2], "fr")
     if st.button("كلمة جديدة ➡️"):
-        st.session_state.word = random.choice(words)
+        st.session_state.word = random.choice(WORDS)
         st.rerun()
     st.write(f"عندنا دابا {len(WORDS)} كلمة ! 🎉")
 
