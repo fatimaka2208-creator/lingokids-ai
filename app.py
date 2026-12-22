@@ -72,7 +72,7 @@ words = [("Snake 🐍","أفعى","Serpent","Snake"),("Frog 🐸","ضفدع","Gr
     ("Hand ✋","يد","Main","Hand"),("Eye 👁️","عين","Oeil","Eye"),
     ("Nose 👃","أنف","Nez","Nose"),("Mouth 👄","فم","Bouche","Mouth"),
     ("Hair 💇","شعر","Cheveux","Hair"),("Foot 🦶","قدم","Pied","Foot"),("Heart ❤️","قلب","Coeur","Heart"),
-]
+]]
 
 def play(text, lang):
     tts = gTTS(text, lang=lang)
