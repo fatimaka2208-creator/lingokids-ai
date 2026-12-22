@@ -110,7 +110,7 @@ with tab2:
     st.write("اسمع و جاوب 🔊")
     if st.button("🔊 اسمع الكلمة"):
         play(q[3], "en")
-    choices = [q[1]] + random.sample([x[1] for x in words if x[1]!=q[1]], 3)
+    choices = [q[1]] + random.sample([x[1] for x in WORDS if x[1]!=q[1]], 3)
     random.shuffle(choices)
     for c in choices:
         if st.button(c, key=c+q[0]):
@@ -119,7 +119,7 @@ with tab2:
             else:
                 st.error(f"لا، الصحيح هو : {q[1]}")
     if st.button("سؤال جديد 🔄"):
-        st.session_state.quiz = random.choice(words)
+        st.session_state.quiz = random.choice(WORDS)
         st.rerun()
 
 with tab3:
