@@ -104,7 +104,7 @@ with tab1:
 with tab2:
     st.header("شنو هي هاد الكلمة؟")
     if "quiz" not in st.session_state:
-        st.session_state.quiz = random.choice(words)
+        st.session_state.quiz = random.choice(WORDS)
     q = st.session_state.quiz
     st.subheader(q[0])
     st.write("اسمع و جاوب 🔊")
