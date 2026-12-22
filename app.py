@@ -17,7 +17,7 @@ h1 { text-align: center; color: #FF4B9B; }
 
 st.markdown("<h1>🌍 LingoKids AI ✨</h1>", unsafe_allow_html=True)
 st.markdown("<p style='text-align:center; font-size:20px;'>Apprendre en jouant 🎮</p>", unsafe_allow_html=True)
-    ("Snake 🐍","أفعى","Serpent","Snake"),("Frog 🐸","ضفدع","Grenouille","Frog"),("Butterfly 🦋","فراشة","Papillon","Butterfly"),
+words = [("Snake 🐍","أفعى","Serpent","Snake"),("Frog 🐸","ضفدع","Grenouille","Frog"),("Butterfly 🦋","فراشة","Papillon","Butterfly"),
     ("Bee 🐝","نحلة","Abeille","Bee"),("Apple 🍎","تفاحة","Pomme","Apple"),("Banana 🍌","موز","Banane","Banana"),
     ("Orange 🍊","برتقال","Orange","Orange"),("Strawberry 🍓","فراولة","Fraise","Strawberry"),("Grapes 🍇","عنب","Raisin","Grapes"),
     ("Watermelon 🍉","بطيخ","Pastèque","Watermelon"),("Lemon 🍋","ليمون","Citron","Lemon"),("Mango 🥭","مانجو","Mangue","Mango"),
