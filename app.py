@@ -17,7 +17,7 @@ h1 { text-align: center; color: #FF4B9B; }
 
 st.markdown("<h1>🌍 LingoKids AI ✨</h1>", unsafe_allow_html=True)
 st.markdown("<p style='text-align:center; font-size:20px;'>Apprendre en jouant 🎮</p>", unsafe_allow_html=True)
-words = [("Snake 🐍","أفعى","Serpent","Snake"),("Frog 🐸","ضفدع","Grenouille","Frog"),("Butterfly 🦋","فراشة","Papillon","Butterfly"),
+WORDS = [("Snake 🐍","أفعى","Serpent","Snake"),("Frog 🐸","ضفدع","Grenouille","Frog"),("Butterfly 🦋","فراشة","Papillon","Butterfly"),
     ("Bee 🐝","نحلة","Abeille","Bee"),("Apple 🍎","تفاحة","Pomme","Apple"),("Banana 🍌","موز","Banane","Banana"),
     ("Orange 🍊","برتقال","Orange","Orange"),("Strawberry 🍓","فراولة","Fraise","Strawberry"),("Grapes 🍇","عنب","Raisin","Grapes"),
     ("Watermelon 🍉","بطيخ","Pastèque","Watermelon"),("Lemon 🍋","ليمون","Citron","Lemon"),("Mango 🥭","مانجو","Mangue","Mango"),
@@ -83,7 +83,7 @@ tab1, tab2, tab3 = st.tabs(["📚 كلمات","🎮 لعبة","🤖 اسأل AI"
 
 with tab1:
     if "word" not in st.session_state:
-        st.session_state.word = random.choice(words)
+        st.session_state.word = random.choice(WORDS)
     w = st.session_state.word
     st.header(w[0])
     st.write(f"بالإنجليزية : {w[3]}")
@@ -110,7 +110,7 @@ with tab2:
     st.write("اسمع و جاوب 🔊")
     if st.button("🔊 اسمع الكلمة"):
         play(q[3], "en")
-    choices = [q[1]] + random.sample([x[1] for x in WORDS if x[1]!=q[1]], 3)
+    choices = [q[1]] + random.sample([x[1] for x in words if x[1]!=q[1]], 3)
     random.shuffle(choices)
     for c in choices:
         if st.button(c, key=c+q[0]):
