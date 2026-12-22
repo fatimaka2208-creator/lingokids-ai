@@ -4,15 +4,19 @@ from gtts import gTTS
 import io
 
 st.set_page_config(page_title="LingoKids AI", page_icon="🌈")
-st.title("🌈 LingoKids AI")
-st.write("تعلم الإنجليزية و الفرنسية باللعب و بالصوت 🔊 ❤️")
 
-WORDS = [
-    ("Dog 🐶","كلب","Chien","Dog"),("Cat 🐱","قط","Chat","Cat"),("Bird 🐦","عصفور","Oiseau","Bird"),
-    ("Fish 🐟","سمكة","Poisson","Fish"),("Lion 🦁","أسد","Lion","Lion"),("Tiger 🐯","نمر","Tigre","Tiger"),
-    ("Elephant 🐘","فيل","Éléphant","Elephant"),("Monkey 🐵","قرد","Singe","Monkey"),("Rabbit 🐰","أرنب","Lapin","Rabbit"),
-    ("Horse 🐴","حصان","Cheval","Horse"),("Cow 🐄","بقرة","Vache","Cow"),("Sheep 🐑","خروف","Mouton","Sheep"),
-    ("Duck 🦆","بطة","Canard","Duck"),("Chicken 🐔","دجاجة","Poule","Chicken"),("Mouse 🐭","فأر","Souris","Mouse"),
+
+# هنا لصقي كود الديزاين
+st.markdown("""
+<style>
+.stApp { background: linear-gradient(180deg, #FFF3F8, #E8F7FF); }
+h1 { text-align: center; color: #FF4B9B; }
+.stButton>button { background: #FF4B9B; color: white; border-radius: 20px; font-size: 20px; padding: 12px 25px; border: none; }
+</style
+""", unsafe_allow_html=True)
+
+st.markdown("<h1>🌍 LingoKids AI ✨</h1>", unsafe_allow_html=True)
+st.markdown("<p style='text-align:center; font-size:20px;'>Apprendre en jouant 🎮</p>", unsafe_allow_html=True)
     ("Snake 🐍","أفعى","Serpent","Snake"),("Frog 🐸","ضفدع","Grenouille","Frog"),("Butterfly 🦋","فراشة","Papillon","Butterfly"),
     ("Bee 🐝","نحلة","Abeille","Bee"),("Apple 🍎","تفاحة","Pomme","Apple"),("Banana 🍌","موز","Banane","Banana"),
     ("Orange 🍊","برتقال","Orange","Orange"),("Strawberry 🍓","فراولة","Fraise","Strawberry"),("Grapes 🍇","عنب","Raisin","Grapes"),
