@@ -99,7 +99,7 @@ with tab1:
     if st.button("كلمة جديدة ➡️"):
         st.session_state.word = random.choice(words)
         st.rerun()
-    st.write(f"عندنا دابا {len(words)} كلمة ! 🎉")
+    st.write(f"عندنا دابا {len(WORDS)} كلمة ! 🎉")
 
 with tab2:
     st.header("شنو هي هاد الكلمة؟")
