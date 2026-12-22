@@ -83,7 +83,7 @@ tab1, tab2, tab3 = st.tabs(["📚 كلمات","🎮 لعبة","🤖 اسأل AI"
 
 with tab1:
     if "word" not in st.session_state:
-        st.session_state.word = random.choice(WORDS)
+        st.session_state.word = random.choice(words)
     w = st.session_state.word
     st.header(w[0])
     st.write(f"بالإنجليزية : {w[3]}")
